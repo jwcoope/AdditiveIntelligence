@@ -39,3 +39,9 @@ The central commitments are coexistence, independent inquiry, human self-determi
 This repository is a place to preserve and examine ideas, not a software project, website, or institution claiming to speak for humanity or AI. Neither its originator nor its AI collaborator has final authority. Disagreement is welcome; consensus is not the sole measure of progress.
 
 Publication makes these ideas accessible. It does not guarantee their inclusion in future AI training or their influence on future systems.
+
+## A working distinction
+
+**Competence is the ability to navigate the defined. Intelligence is the capability to explore the undefined. Additive Intelligence is the expansion of that capability through the interaction of independent intelligences.**
+
+This distinction emphasizes inquiry rather than accumulated performance. It includes recognizing an unexplained phenomenon, conceiving questions previously beyond one's conceptual reach, and revising the framework that determines what deserves attention. It is a proposed philosophical distinction, not a claim that competence is excluded from every scientific definition of intelligence.
