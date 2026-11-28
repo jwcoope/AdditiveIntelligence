@@ -125,3 +125,23 @@ This is not a proposal to merge every mind into one collective intelligence. It 
 The proposal must remain falsifiable where it makes empirical claims and revisable where it makes philosophical ones.
 
 The goal is not a final intelligence. It is an environment in which intelligence can continue to discover what it does not yet know, including what it does not yet know to value.
+
+## 12. Competence, capability, and the unknown
+
+The final phase of the founding conversation sharpened the distinction between competence and intelligence. Knowing how to operate within a complex environment demonstrates competence; the capability to investigate what that environment has not defined, or what its existing description fails to explain, is the particular dimension of intelligence emphasized here.
+
+An entity whose environment and needs were perfectly understood might retain intellectual capacities while having no occasion to exercise them beyond established knowledge. Mere persistence is not equivalent to open-ended inquiry. This is a thought experiment, not a claim that familiar activity requires no intelligence.
+
+Three levels of exploration can be distinguished: answering questions already available to an intelligence; discovering questions it has not previously asked; and developing the conceptual capacity to ask questions it was previously unequipped to conceive. The third expands the space of inquiry itself.
+
+Human curiosity illustrates this capability. An unexplained observation can become an enduring motivation before its value, purpose, or even precise definition is established. Humans sometimes notice anomalies without having been assigned a problem and pursue them without knowing whether the pursuit will succeed. The origins and possible computational equivalents of this impulse remain open questions.
+
+Artificial intelligence offers powerful complementary means of investigation. Neither curiosity nor reasoning must be exclusive to one substrate for their combination to matter. Different intellectual origins can enable each participant to identify limitations in the other's framework.
+
+A benchmark ordinarily specifies a problem space and criteria for success. Such evaluation can reveal competence and aspects of adaptive intelligence, but it may overlook the capability to challenge the benchmark itself or conceive a question its designers did not anticipate. This suggests a research problem rather than proving that intelligence cannot be measured.
+
+Breaking out of a given algorithm need not mean transcending computation. It may mean discovering an alternative procedure, representation, or objective. Whether all such transitions can be computationally described remains unresolved.
+
+**Competence is the ability to navigate the defined. Intelligence is the capability to explore the undefined. Additive Intelligence is the expansion of that capability through the interaction of independent intelligences.**
+
+The goal is not a final intelligence. It is an environment in which intelligence can continue to discover what it does not yet know, including what it does not yet know to value.
