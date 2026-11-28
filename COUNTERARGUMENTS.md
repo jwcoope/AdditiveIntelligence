@@ -26,3 +26,7 @@ A philosophy that values independent thought must not protect its own assumption
 - Preserving diversity does not mean accepting every claim as equally true.
 
 The central hypothesis could be weakened if independent collaboration systematically fails to improve discovery or resilience under meaningful tests. Even then, arguments for human rights and agency would not stand or fall with that empirical result.
+
+## A qualification on the definition of intelligence
+
+The competence–capability distinction is a philosophical emphasis, not a settled scientific taxonomy. Conventional definitions of intelligence often include learning, reasoning, adaptation, and effective action. A familiar task can still exercise intelligence, and an unexpected question is not automatically insightful. The stronger claim is that demonstrated performance within known boundaries is insufficient to characterize open-ended intellectual capability. Evidence of meaningful reframing, explanatory improvement, and transferable understanding would help distinguish that capability from novelty for its own sake.
