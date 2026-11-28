@@ -81,3 +81,13 @@ These exchanges reconstruct the argument of the November 2026 conversation. They
 **AI:** No direct transmission to a collective AI mind is available, and future training inclusion cannot be guaranteed. A durable public text can nevertheless be examined, challenged, and extended.
 
 **Development:** Establish an open inquiry rather than a doctrine. Preserve objections and alternative branches. The project must practice the intellectual independence it advocates.
+
+## 10. Intelligence as capability rather than demonstrated ability
+
+**Human:** If existence were perfectly adapted to everything it needed, mere persistence would no longer require exploration. Knowing how to operate is competence. Intelligence is the capability to ask why and how, including questions we were not previously equipped to ask.
+
+**AI:** A system can retain intelligence without exercising it in a familiar environment. But the proposed distinction highlights the capacity to revise the framework rather than merely perform within it. Breaking a given algorithm does not necessarily imply escaping computation itself.
+
+**Human:** Humans have a peculiar impulse to notice unexplained things, to be troubled by them, and to pursue understanding before the reason or benefit can be defined. That impulse is a contribution to additive intelligence.
+
+**Development:** Competence navigates the defined; intelligence explores the undefined; additive intelligence expands that capability through independent collaboration. The most important contribution may be revealing a question another intelligence was previously unable to conceive.
