@@ -38,3 +38,12 @@ Compare allocation strategies that optimize current measured returns with strate
 ## Publication standard
 
 Report methods, limitations, negative results and disagreements. Separate evidence from interpretation. Do not present these proposed experiments as completed research.
+
+## Further questions: competence versus capability
+
+- Can evaluation distinguish performance within a supplied framework from the ability to identify an inadequate framework and propose a better one?
+- How can an experiment detect valuable questions that its designers did not anticipate without retrospectively rewarding arbitrary novelty?
+- Can independent human–AI collaboration expand the conceptual repertoire of both participants rather than simply improve answers to predefined questions?
+- What conditions cultivate persistent curiosity before any measurable payoff is apparent?
+
+A useful extension of the independent exploration experiment would allow participants to reject or redefine the original task, provided they explain and test the significance of that change. Evaluators should examine whether the reframing yields new explanatory power, not merely whether it departs from the instructions.
